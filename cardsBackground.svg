@@ -1,0 +1,41 @@
+<svg width="400" height="250" viewBox="0 0 400 250" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="400" y2="250" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F7F8F2"></stop>
+      <stop offset="100%" stop-color="#E8F2E4"></stop>
+    </linearGradient>
+
+    <radialGradient id="circle1" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(320 60) rotate(90) scale(90)">
+      <stop stop-color="#D9E8D3"></stop>
+      <stop offset="1" stop-color="#D9E8D3" stop-opacity="0"></stop>
+    </radialGradient>
+
+    <radialGradient id="circle2" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(60 200) rotate(90) scale(100)">
+      <stop stop-color="#CFE4C5"></stop>
+      <stop offset="1" stop-color="#CFE4C5" stop-opacity="0"></stop>
+    </radialGradient>
+  </defs>
+
+  <!-- Background -->
+  <rect width="400" height="250" rx="20" fill="url(#bg)"></rect>
+
+  <!-- Decorative blobs -->
+  <circle cx="320" cy="60" r="90" fill="url(#circle1)"></circle>
+  <circle cx="60" cy="200" r="100" fill="url(#circle2)"></circle>
+
+  <!-- Organic leaves -->
+  <path d="M310 120
+           C330 90 360 85 375 105
+           C355 110 335 130 320 155
+           C315 145 310 135 310 120Z" fill="#A8C89E" opacity=".35"></path>
+
+  <path d="M80 70
+           C100 40 140 45 150 70
+           C125 72 100 95 90 120
+           C82 105 78 90 80 70Z" fill="#9FCB8F" opacity=".3"></path>
+
+  <!-- Thin accent lines -->
+  <path d="M40 180 Q150 130 260 180 T390 180" stroke="#C6D8BF" stroke-width="2" fill="none" opacity=".5"></path>
+
+  <path d="M30 40 Q120 10 220 45" stroke="#D6E6CF" stroke-width="2" fill="none" opacity=".5"></path>
+</svg>

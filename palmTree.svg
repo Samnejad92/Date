@@ -1,0 +1,86 @@
+<svg width="420" height="500" viewBox="0 0 420 500" xmlns="http://www.w3.org/2000/svg">
+
+  <defs>
+
+    <!-- Trunk -->
+    <linearGradient id="trunk" x1="0%" y1="0%" x2="100%">
+      <stop offset="0%" stop-color="#8A5A33"></stop>
+      <stop offset="50%" stop-color="#B67B46"></stop>
+      <stop offset="100%" stop-color="#70451F"></stop>
+    </linearGradient>
+
+    <!-- Leaves -->
+    <linearGradient id="leaf" x1="0%" y1="0%" x2="100%">
+      <stop offset="0%" stop-color="#5F9C3F"></stop>
+      <stop offset="100%" stop-color="#1F5F2D"></stop>
+    </linearGradient>
+
+    <!-- Dates -->
+    <radialGradient id="date">
+      <stop offset="0%" stop-color="#C67A3A"></stop>
+      <stop offset="100%" stop-color="#6A3116"></stop>
+    </radialGradient>
+
+    <filter id="shadow">
+      <feDropShadow dx="0" dy="6" stdDeviation="5" flood-opacity=".2"></feDropShadow>
+    </filter>
+
+  </defs>
+
+  <!-- Shadow -->
+  <ellipse cx="210" cy="470" rx="85" ry="18" fill="#000" opacity=".12"></ellipse>
+
+  <!-- Trunk -->
+  <path d="
+      M190 430
+      C185 330 188 220 202 135
+      C208 95 218 70 215 40
+      C230 65 235 95 236 135
+      C238 225 232 330 225 430
+      Z" fill="url(#trunk)" filter="url(#shadow)"></path>
+
+  <!-- Trunk Rings -->
+  <g stroke="#7A4C27" stroke-width="2" opacity=".5">
+    <line x1="193" y1="390" x2="223" y2="382"></line>
+    <line x1="194" y1="355" x2="224" y2="348"></line>
+    <line x1="196" y1="320" x2="226" y2="313"></line>
+    <line x1="198" y1="285" x2="228" y2="278"></line>
+    <line x1="199" y1="250" x2="229" y2="243"></line>
+    <line x1="201" y1="215" x2="230" y2="208"></line>
+    <line x1="203" y1="180" x2="232" y2="173"></line>
+  </g>
+
+  <!-- Palm Leaves -->
+  <g fill="url(#leaf)">
+
+    <path d="M215 60 C120 20 60 40 20 90 C80 80 135 95 205 90 Z"></path>
+    <path d="M215 60 C90 70 40 120 25 170 C95 135 155 125 212 95 Z"></path>
+    <path d="M215 60 C95 135 75 205 95 255 C150 180 185 145 220 95 Z"></path>
+
+    <path d="M215 60 C310 20 370 40 400 90 C340 80 285 95 220 90 Z"></path>
+    <path d="M215 60 C340 70 390 120 395 170 C330 140 275 125 220 95 Z"></path>
+    <path d="M215 60 C330 140 345 210 320 260 C280 180 245 140 215 95 Z"></path>
+
+    <path d="M215 60 C170 -10 150 -20 120 -35 C145 30 170 60 205 82 Z"></path>
+    <path d="M215 60 C255 -5 280 -20 315 -30 C285 25 260 55 225 82 Z"></path>
+
+  </g>
+
+  <!-- Date Clusters -->
+  <g fill="url(#date)">
+
+    <circle cx="185" cy="105" r="5"></circle>
+    <circle cx="175" cy="113" r="5"></circle>
+    <circle cx="195" cy="114" r="5"></circle>
+    <circle cx="184" cy="123" r="5"></circle>
+    <circle cx="172" cy="125" r="5"></circle>
+
+    <circle cx="240" cy="100" r="5"></circle>
+    <circle cx="252" cy="108" r="5"></circle>
+    <circle cx="243" cy="118" r="5"></circle>
+    <circle cx="231" cy="116" r="5"></circle>
+    <circle cx="248" cy="123" r="5"></circle>
+
+  </g>
+
+</svg>
